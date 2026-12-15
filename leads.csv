@@ -1,0 +1,9 @@
+lead_id,campaign_id,lead_status,sale_amount_mad
+L01,C01,Customer,1600
+L02,C01,Customer,900
+L03,C01,Lost,0
+L04,C02,Customer,1200
+L05,C02,Lost,0
+L06,C02,Lost,0
+L07,C03,Customer,1500
+L08,C03,Customer,600
